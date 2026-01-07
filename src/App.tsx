@@ -1,21 +1,23 @@
-import type React from "react";
-import Button from "./components/Button";
-import Container from "./components/Container";
-import TextCard from "./components/TextCard";
-import { House, Book } from "lucide-react";
+// import type React from "react";
+// import Button from "./components/Button";
+// import Container from "./components/Container";
+// import TextCard from "./components/TextCard";
+// import { House, Book } from "lucide-react";
+
+import CounterApp from "./components/CounterApp";
 
 function App() {
   // const handleClick = () => {
   //   alert("hello world")
   // }
 
-  const handleClick = (e: React.MouseEvent<HTMLButtonElement>) => {
-    alert("hello world");
-    console.log(e.currentTarget);
-  };
+  // const handleClick = (e: React.MouseEvent<HTMLButtonElement>) => {
+  //   alert("hello world");
+  //   console.log(e.currentTarget);
+  // };
   return (
     <main>
-      <Container className="p-5 space-y-1.5">
+      {/* <Container className="p-5 space-y-1.5">
         <TextCard
           icon={<House />}
           heading="Text Card One"
@@ -30,7 +32,8 @@ function App() {
         <Button variant="outline" onClick={handleClick}>
           Click me
         </Button>
-      </Container>
+      </Container> */}
+      <CounterApp/>
     </main>
   );
 }
