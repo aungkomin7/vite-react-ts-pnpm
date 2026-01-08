@@ -1,12 +1,6 @@
-import type { FC, PropsWithChildren, ButtonHTMLAttributes } from "react";
+import type { FC } from "react";
+import type { ButtonProps, ButtonVariant } from "../types/PropsTypes";
 
-type ButtonVariant = "solid" | "plain" | "outline";
-
-type ButtonProps = PropsWithChildren<
-  ButtonHTMLAttributes<HTMLButtonElement> & {
-    variant?: ButtonVariant;
-  }
->;
 
 const Button: FC<ButtonProps> = ({
   children,

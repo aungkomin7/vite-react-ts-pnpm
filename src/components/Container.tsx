@@ -1,8 +1,7 @@
-import type { FC, PropsWithChildren } from "react";
+import type { FC } from "react";
+import type { ContainerProps } from "../types/PropsTypes";
 
-type ContainerProps = PropsWithChildren<{
-  className?: string;
-}>;
+
 
 const Container: FC<ContainerProps> = ({ children, className = "" }) => {
   return (
